@@ -33,7 +33,7 @@ From inside a week's folder (for example `cd week01`):
 npm start
 ```
 
-A message pops up in the lower right corner. Click **Open in Browser** to see the site. Press **Ctrl+C** in the terminal to stop the server.
+If a message pops up in the lower right corner, click **Open in Browser**. If it doesn't, click the **Ports** tab next to **Terminal**, hover over the address for port 3000, and click the globe icon. Press **Ctrl+C** in the terminal to stop the server.
 
 ## Turning in a lab
 
