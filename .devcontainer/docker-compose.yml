@@ -9,6 +9,7 @@ services:
     network_mode: service:db
     environment:
       DATABASE_URL: postgres://store:store@localhost:5432/grandriver
+      PSQL_PAGER: cat
 
   db:
     image: postgres:18
